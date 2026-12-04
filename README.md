@@ -1,5 +1,7 @@
 # 각종 치트 시트 모음🤗
 
+[English](./README.en.md) | [한국어](./README.md)
+
 ![GitHub Repo stars](https://img.shields.io/github/stars/partrita/cheatsheets?style=social)
 ![GitHub last commit](https://img.shields.io/github/last-commit/partrita/cheatsheets)
 ![GitHub issues](https://img.shields.io/github/issues/partrita/cheatsheets)
