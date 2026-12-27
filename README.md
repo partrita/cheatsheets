@@ -8,7 +8,9 @@
 ![GitHub pull requests](https://img.shields.io/github/issues-pr/partrita/cheatsheets)
 ![GitHub license](https://img.shields.io/github/license/partrita/cheatsheets)
 
-![](./demo.png)
+![](./cheatsheet_demo.png)
+
+**온라인에서 보기:** <https://partrita.github.io/cheatsheets/> · **PDF 다운로드:** [Releases](https://github.com/partrita/cheatsheets/releases)
 
 ## 🚀 소개
 
@@ -20,7 +22,7 @@
 
 ## 📥 PDF 다운로드
 
-각 치트시트의 PDF 버전은 릴리즈 페이지에 자동으로 업로드됩니다. 가장 최신 버전의 치트시트를 손쉽게 확인하고 다운로드하여 오프라인에서도 편리하게 활용하세요.
+각 치트시트의 PDF 버전은 [릴리즈 페이지](https://github.com/partrita/cheatsheets/releases)에 자동으로 업로드됩니다. 가장 최신 버전의 치트시트를 손쉽게 확인하고 다운로드하여 오프라인에서도 편리하게 활용하세요.
 
 ## 🛠️ Typst 문서 빌드 방법
 
@@ -36,6 +38,8 @@ Typst 문서를 직접 빌드하여 PDF 또는 다른 형식으로 변환할 수
     pixi run build
     ```
     이 명령은 `dist/` 디렉토리에 모든 치트시트의 PDF 버전을 생성합니다.
+
+소스 파일 유효성만 검사하려면 다음 명령어를 실행합니다:
 
 ```bash
 pixi run check
